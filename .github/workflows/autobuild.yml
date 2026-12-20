@@ -411,7 +411,7 @@ jobs:
             echo "- \`...-cudaNN.N.tar.gz\`: **bundled** -- ships libcudart/libcublas/libcublasLt in \`lib/\`; the host needs only the NVIDIA driver."
             echo "- \`...-cudaNN.N-system.tar.gz\`: **system CUDA** -- binaries only; the host supplies its own CUDA toolkit/runtime."
             echo
-            echo "Linux binaries carry RUNPATH \`\\$ORIGIN:\\$ORIGIN/lib\`; the bundled tarball's \`lib/\` holds libcudart/libcublas/libcublasLt."
+            echo "Linux binaries carry RUNPATH \`\$ORIGIN:\$ORIGIN/lib\`; the bundled tarball's \`lib/\` holds libcudart/libcublas/libcublasLt."
             echo
             echo "## Usage"
             echo '```'
